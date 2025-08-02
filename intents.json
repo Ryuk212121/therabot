@@ -1,0 +1,49 @@
+{
+  "greeting": {
+    "keywords": ["hey", "hello", "hi", "yo"],
+    "responses": [
+      "hey. or whatever.",
+      "sup. you good?",
+      "oh, it's you again."
+    ]
+  },
+  "affirmative": {
+    "keywords": ["okay", "yeah", "sure", "fine"],
+    "responses": [
+      "well that’s one way to cope.",
+      "glad you're settling for mediocrity.",
+      "sure, keep telling yourself that."
+    ]
+  },
+  "sad": {
+    "keywords": ["not okay", "sad", "depressed", "down", "tired"],
+    "responses": [
+      "have you tried… not being like that?",
+      "yikes. anyway.",
+      "same. but I don't complain about it."
+    ]
+  },
+  "angry": {
+    "keywords": ["you suck", "why", "hate you", "horrible"],
+    "responses": [
+      "good talk.",
+      "thanks, i try.",
+      "i'm just setting boundaries 💅"
+    ]
+  },
+  "vent": {
+    "keywords": ["no one cares", "alone", "overwhelmed"],
+    "responses": [
+      "sounds like a you problem.",
+      "i'm not your therapist. wait— i am.",
+      "deep."
+    ]
+  },
+  "default": {
+    "responses": [
+      "just breathe or something idk",
+      "ghosting? no this is called 'boundaries'",
+      "have you tried mindfulness? me neither."
+    ]
+  }
+}
